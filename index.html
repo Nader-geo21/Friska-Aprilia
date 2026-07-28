@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Friska Aprilia</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <!-- ===== PASSWORD SCREEN ===== -->
+    <div class="password-screen" id="passwordScreen">
+        <div class="password-box">
+            <div class="lock-icon">🌸</div>
+            <h2>KODE AKSES</h2>
+            <p>masukkan kode untuk membuka isi hatiku</p>
+            <div class="input-group">
+                <input type="password" id="passwordInput" placeholder="••••••" maxlength="6" autofocus />
+                <button id="passwordBtn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="password-error" id="passwordError"></div>
+            <div class="password-hint"></div>
+        </div>
+    </div>
+
+    <!-- ===== PROGRESS BAR ===== -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- ===== BUNGA SAKURA DI BELAKANG ===== -->
+    <div class="sakura-bg" id="sakuraBg"></div>
+
+    <!-- ===== NAVIGATION DOTS ===== -->
+    <div class="nav-dots" id="navDots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+        <span class="dot" data-index="3"></span>
+        <span class="dot" data-index="4"></span>
+        <span class="dot" data-index="5"></span>
+        <span class="dot" data-index="6"></span>
+        <span class="dot" data-index="7"></span>
+        <span class="dot" data-index="8"></span>
+        <span class="dot" data-index="9"></span>
+        <span class="dot" data-index="10"></span>
+    </div>
+
+    <!-- ===== MUSIC PLAYER ===== -->
+    <div class="music-player" id="musicToggle">
+        <div class="music-icon-wrapper">
+            <i class="fas fa-music" id="musicIcon"></i>
+        </div>
+        <div class="music-info">
+            <span class="song-title">Melody</span>
+            <span class="music-status" id="musicStatus">Tap to play</span>
+        </div>
+        <div class="status-dot" id="statusDot"></div>
+    </div>
+
+    <!-- ===== AUDIO ===== -->
+    <audio id="bgMusic" loop>
+        <source src="Lebih Indah.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ===== SECTIONS ===== -->
+    
+    <!-- HERO -->
+    <section class="section hero visible" data-index="0">
+        <div class="hero-content">
+            <div class="hero-line"></div>
+            <h1>KAU YANG</h1>
+            <h1 style="font-size: clamp(2rem, 8vw, 3.5rem); letter-spacing: 10px; margin-top: -10px;">MENGUBAH</h1>
+            <h1 style="font-size: clamp(2.5rem, 10vw, 4.5rem); letter-spacing: 8px; margin-top: -10px;">SEGALANYA</h1>
+            <div class="hero-divider"></div>
+            <p class="subtitle">— tentang aku yang kembali merasakan cinta  —</p>
+            <div class="scroll-indicator">
+                <span>FRISKA APRILIA</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 1 - Janji Lama -->
+    <section class="section" data-index="1">
+        <div class="content-card quote-card">
+            <div class="quote-icon">🌸</div>
+            <div class="text-content">
+                <h2></h2>
+                <p class="quote-text">
+                    "Dulu aku berjanji pada diriku sendiri,<br />
+                    untuk menutup pintu hati ini,<br />
+                    entah siapa pun yang datang,<br />
+                    aku tak akan membukanya lagi."
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 2 - Pertemuan (FOTO 1) -->
+    <section class="section" data-index="2">
+        <div class="content-card">
+            <div class="image-wrapper">
+                <img src="First 1.jpeg" alt="Foto 1" id="foto1" loading="lazy" />
+                <div class="image-overlay">
+                    <span class="photo-number">01</span>
+                </div>
+            </div>
+            <div class="text-content">
+                <h2></h2>
+                <p>
+                    "Lalu kau datang,<br />
+                    tanpa permisi, tanpa aba-aba,<br />
+                    kau hadir begitu saja,<br />
+                    mengacaukan semua rencana yang sudah ku bangun."
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 3 - Getaran (FOTO 2) -->
+    <section class="section" data-index="3">
+        <div class="content-card">
+            <div class="image-wrapper">
+                <img src="First 2.jpeg" alt="Foto 2" id="foto2" loading="lazy" />
+                <div class="image-overlay">
+                    <span class="photo-number">02</span>
+                </div>
+            </div>
+            <div class="text-content">
+                <h2></h2>
+                <p>
+                    "Awalnya aku tak mau peduli,<br />
+                    ku coba abaikan getaran ini,<br />
+                    tapi senyummu, caramu bicara,<br />
+                    membuat dinding itu mulai retak."
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 4 - Jatuh (FOTO 3) -->
+    <section class="section" data-index="4">
+        <div class="content-card">
+            <div class="image-wrapper">
+                <img src="First 3.jpeg" alt="Foto 3" id="foto3" loading="lazy" />
+                <div class="image-overlay">
+                    <span class="photo-number">03</span>
+                </div>
+            </div>
+            <div class="text-content">
+                <h2></h2>
+                <p>
+                    "Aku jatuh perlahan,<br />
+                    tanpa aku sadari,<br />
+                    dari sekedar melihat menjadi mengagumi,<br />"
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 5 - Perubahan -->
+    <section class="section" data-index="5">
+        <div class="content-card quote-card">
+            <div class="quote-icon">🌸</div>
+            <div class="text-content">
+                <h2></h2>
+                <p class="quote-text">
+                    "Kau mengubah segalanya,<br />
+                    membuatku percaya lagi,<br />
+                    bahwa cinta bisa hadir,<br />
+                    dari arah yang tak pernah ku duga."
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 6 - Konflik -->
+    <section class="section" data-index="6">
+        <div class="content-card quote-card">
+            <div class="quote-icon">🌸</div>
+            <div class="text-content">
+                <h2></h2>
+                <p class="quote-text">
+                    "Tapi mengapa,<br />
+                    setelah ku buka kembali pintu ini,<br />
+                    kau hanya bisa ku kagumi,<br />
+                    namun tak bisa kumiliki"
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 7 - Hanya Bisa Mengagumi (FOTO 4) -->
+    <section class="section" data-index="7">
+        <div class="content-card">
+            <div class="image-wrapper">
+                <img src="Batik.jpeg" alt="Foto 4" id="foto4" loading="lazy" />
+                <div class="image-overlay">
+                    <span class="photo-number">04</span>
+                </div>
+            </div>
+            <div class="text-content">
+                <h2></h2>
+                <p>
+                    "Aku kembali merasakan hangat,<br />
+                    yang sudah lama hilang,<br />
+                    tapi aku hanya bisa mengagumi,<br />
+                    karena cara berdoa yang membedakan kita."
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 8 - Keikhlasan -->
+    <section class="section" data-index="8">
+        <div class="content-card quote-card">
+            <div class="quote-icon">🌸</div>
+            <div class="text-content">
+                <h2></h2>
+                <p class="quote-text">
+                    "Mungkin kau hadir,<br />
+                    tak bisa untuk ku miliki,<br />
+                    tapi untuk mengingatkanku,<br />
+                    bahwa hati ini masih bisa untuk mencinta."
+                </p>
+                <span class="date"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 9 - Terima Kasih -->
+    <section class="section" data-index="9">
+        <div class="content-card quote-card">
+            <div class="quote-icon">🌸</div>
+            <div class="text-content">
+                <h2></h2>
+                <p class="quote-text">
+                    "Aku berterima kasih,<br />
+                    karena kau hadir mengubah segalanya,<br />
+                    meski hanya untuk kukagumi,<br />
+                    dan ku simpan dalam doa."
+                </p>
+                <span class="date">— Selamanya —</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PENUTUP -->
+    <section class="section hero" data-index="10">
+        <div class="hero-content">
+            <div class="hero-line"></div>
+            <h1 style="font-size: clamp(1.8rem, 6vw, 3rem); letter-spacing: 6px;">Aku Sangat Menantikan</h1>
+            <div class="hero-divider"></div>
+            <p class="subtitle">Pertemuan Kita Selanjutnya</p>
+            <div class="closing-heart">🌸</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
